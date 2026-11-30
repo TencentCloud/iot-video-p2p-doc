@@ -60,6 +60,27 @@
         "pages/ipc-fill/demo",
         "pages/ipc-ptz/demo"
       ]
+    },
+    {
+      "root": "pages/iot",
+      "pages": [
+        "pages/login/login",
+        "pages/device/device",
+        "pages/call/call",
+        "pages/message/message",
+        "pages/push-notify/push-notify",
+        "pages/profile/profile",
+        "pages/add-device/add-device",
+        "pages/preview/preview",
+        "pages/cloud-storage/cloud-storage",
+        "pages/lamp/lamp"
+      ],
+      "plugins": {
+        "tx-iot-sdk": {
+          "version": "latest",
+          "provider": "wx5201edc27c631209"
+        }
+      }
     }
   ],
   "window": {

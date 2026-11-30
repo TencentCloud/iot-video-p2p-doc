@@ -1,0 +1,7 @@
+{
+  "navigationBarTitleText": "个人信息",
+  "navigationStyle": "custom",
+  "usingComponents": {
+    "incoming-call-banner": "/pages/iot/components/incoming-call-banner/incoming-call-banner"
+  }
+}

@@ -7,6 +7,11 @@ Page({
     navigators: [
       {
         icon: 'video',
+        title: 'IoT 小程序',
+        path: '/pages/iot/pages/login/login',
+      },
+      {
+        icon: 'video',
         title: 'voip呼叫设备',
         path: '/pages/video/pages/voip-call/index?name=voip-call',
       },

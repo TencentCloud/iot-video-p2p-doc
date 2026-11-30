@@ -1,0 +1,8 @@
+{
+  "navigationStyle": "custom",
+  "usingComponents": {
+    "incoming-call-banner": "/pages/iot/components/incoming-call-banner/incoming-call-banner",
+    "iot-pusher": "plugin://tx-iot-sdk/iot-pusher",
+    "iot-player": "plugin://tx-iot-sdk/iot-player"
+  }
+}

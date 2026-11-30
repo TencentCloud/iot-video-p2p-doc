@@ -1,0 +1,10 @@
+/**app.wxss**/
+page {
+  background: #f2f4f7;
+  color: #222;
+  font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Helvetica Neue", Helvetica, "Microsoft YaHei", Arial, sans-serif;
+}
+.container {
+  min-height: 100vh;
+  box-sizing: border-box;
+}
